@@ -6019,16 +6019,16 @@
         },
         {
             "name": "prestashop/ps_facetedsearch",
-            "version": "v4.0.3",
+            "version": "v4.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PrestaShop/ps_facetedsearch.git",
-                "reference": "bd9f09e81d1d49a936b4c0c3fa6b7e846bc53e76"
+                "reference": "08d80f46ef101389a8128232b1a208142c28a718"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PrestaShop/ps_facetedsearch/zipball/bd9f09e81d1d49a936b4c0c3fa6b7e846bc53e76",
-                "reference": "bd9f09e81d1d49a936b4c0c3fa6b7e846bc53e76",
+                "url": "https://api.github.com/repos/PrestaShop/ps_facetedsearch/zipball/08d80f46ef101389a8128232b1a208142c28a718",
+                "reference": "08d80f46ef101389a8128232b1a208142c28a718",
                 "shasum": ""
             },
             "require": {
@@ -6065,9 +6065,9 @@
             "homepage": "https://github.com/PrestaShop/ps_facetedsearch",
             "support": {
                 "issues": "https://github.com/PrestaShop/ps_facetedsearch/issues",
-                "source": "https://github.com/PrestaShop/ps_facetedsearch/tree/v4.0.3"
+                "source": "https://github.com/PrestaShop/ps_facetedsearch/tree/v4.0.4"
             },
-            "time": "2025-12-31T13:27:28+00:00"
+            "time": "2026-06-03T10:20:29+00:00"
         },
         {
             "name": "prestashop/ps_faviconnotificationbo",
@@ -6383,16 +6383,16 @@
         },
         {
             "name": "prestashop/ps_newproducts",
-            "version": "v2.0.0",
+            "version": "v2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PrestaShop/ps_newproducts.git",
-                "reference": "001719211d2cb6847c33458ad64bef056017f0ba"
+                "reference": "ebfc0dd2a838f2ea8ceeb7f6aa5638c1aff99611"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PrestaShop/ps_newproducts/zipball/001719211d2cb6847c33458ad64bef056017f0ba",
-                "reference": "001719211d2cb6847c33458ad64bef056017f0ba",
+                "url": "https://api.github.com/repos/PrestaShop/ps_newproducts/zipball/ebfc0dd2a838f2ea8ceeb7f6aa5638c1aff99611",
+                "reference": "ebfc0dd2a838f2ea8ceeb7f6aa5638c1aff99611",
                 "shasum": ""
             },
             "require": {
@@ -6416,9 +6416,9 @@
             "homepage": "https://github.com/PrestaShop/ps_newproducts",
             "support": {
                 "issues": "https://github.com/PrestaShop/ps_newproducts/issues",
-                "source": "https://github.com/PrestaShop/ps_newproducts/tree/v2.0.0"
+                "source": "https://github.com/PrestaShop/ps_newproducts/tree/v2.0.1"
             },
-            "time": "2026-04-16T13:22:45+00:00"
+            "time": "2026-06-07T18:46:03+00:00"
         },
         {
             "name": "prestashop/ps_searchbar",
